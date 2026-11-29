@@ -2,23 +2,39 @@
   "ok": true,
   "season": "S4",
   "day": "2026-11-29",
-  "generated_at": "2026-11-29 16:28:59",
+  "generated_at": "2026-11-29 16:48:59",
   "refresh_sec": 15,
-  "total_players": 1,
-  "top_score": 11.41,
+  "total_players": 3,
+  "top_score": 59.33,
   "rows": [
     {
       "rank": 1,
       "nickname": "189*****326#0085",
-      "score": 11.41,
-      "presence_min": 6.2,
-      "speaking_min": 2,
-      "screen_min": 4
+      "score": 59.33,
+      "presence_min": 26.2,
+      "speaking_min": 12,
+      "screen_min": 24
+    },
+    {
+      "rank": 2,
+      "nickname": "鬼谷子#3341",
+      "score": 8.04,
+      "presence_min": 19.2,
+      "speaking_min": 0,
+      "screen_min": 19
+    },
+    {
+      "rank": 3,
+      "nickname": "，，#3008",
+      "score": 0.91,
+      "presence_min": 2.5,
+      "speaking_min": 0,
+      "screen_min": 2
     }
   ],
   "source": {
-    "at": "2026-11-29 16:28:54",
-    "members": 4,
+    "at": "2026-11-29 16:48:48",
+    "members": 6,
     "watch_state": "ok"
   },
   "newcomer": {
@@ -27,6 +43,6 @@
     "qualified_count": 0
   },
   "status": "live",
-  "_published_at": "2026-11-29 16:29:02",
-  "_published_epoch": 1795940942
+  "_published_at": "2026-11-29 16:49:01",
+  "_published_epoch": 1795942141
 }

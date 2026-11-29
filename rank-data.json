@@ -2,7 +2,7 @@
   "ok": true,
   "season": "S4",
   "day": "2026-11-29",
-  "generated_at": "2026-11-29 21:13:59",
+  "generated_at": "2026-11-29 21:33:59",
   "refresh_sec": 15,
   "total_players": 13,
   "top_score": 66.92,
@@ -113,7 +113,7 @@
     }
   ],
   "source": {
-    "at": "2026-11-29 21:13:34",
+    "at": "2026-11-29 21:33:26",
     "members": 0,
     "watch_state": "idle"
   },
@@ -123,6 +123,6 @@
     "qualified_count": 0
   },
   "status": "live",
-  "_published_at": "2026-11-29 21:14:01",
-  "_published_epoch": 1795958041
+  "_published_at": "2026-11-29 21:34:01",
+  "_published_epoch": 1795959241
 }

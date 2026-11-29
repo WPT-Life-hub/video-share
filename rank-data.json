@@ -2,9 +2,9 @@
   "ok": true,
   "season": "S4",
   "day": "2026-11-29",
-  "generated_at": "2026-11-29 20:04:00",
+  "generated_at": "2026-11-29 20:23:59",
   "refresh_sec": 15,
-  "total_players": 4,
+  "total_players": 9,
   "top_score": 66.92,
   "rows": [
     {
@@ -25,6 +25,38 @@
     },
     {
       "rank": 3,
+      "nickname": "九道#5546",
+      "score": 7.69,
+      "presence_min": 20.5,
+      "speaking_min": 0,
+      "screen_min": 20
+    },
+    {
+      "rank": 4,
+      "nickname": "阿宇先生#5141",
+      "score": 6.02,
+      "presence_min": 13.0,
+      "speaking_min": 0,
+      "screen_min": 12
+    },
+    {
+      "rank": 5,
+      "nickname": "好运来#5373",
+      "score": 4.31,
+      "presence_min": 11.5,
+      "speaking_min": 0,
+      "screen_min": 12
+    },
+    {
+      "rank": 6,
+      "nickname": "Jasper#0806",
+      "score": 2.88,
+      "presence_min": 11.5,
+      "speaking_min": 0,
+      "screen_min": 0
+    },
+    {
+      "rank": 7,
       "nickname": "，，#3008",
       "score": 0.91,
       "presence_min": 2.5,
@@ -32,17 +64,25 @@
       "screen_min": 2
     },
     {
-      "rank": 4,
-      "nickname": "九道#5546",
-      "score": 0.19,
-      "presence_min": 0.5,
+      "rank": 8,
+      "nickname": "89757#7581",
+      "score": 0.44,
+      "presence_min": 1.2,
+      "speaking_min": 0,
+      "screen_min": 1
+    },
+    {
+      "rank": 9,
+      "nickname": "迎祥又催财#6687",
+      "score": 0.06,
+      "presence_min": 0.2,
       "speaking_min": 0,
       "screen_min": 0
     }
   ],
   "source": {
-    "at": "2026-11-29 20:03:51",
-    "members": 4,
+    "at": "2026-11-29 20:23:56",
+    "members": 9,
     "watch_state": "ok"
   },
   "newcomer": {
@@ -51,6 +91,6 @@
     "qualified_count": 0
   },
   "status": "live",
-  "_published_at": "2026-11-29 20:04:03",
-  "_published_epoch": 1795953843
+  "_published_at": "2026-11-29 20:24:01",
+  "_published_epoch": 1795955041
 }

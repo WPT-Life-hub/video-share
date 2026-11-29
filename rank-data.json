@@ -2,9 +2,9 @@
   "ok": true,
   "season": "S4",
   "day": "2026-11-29",
-  "generated_at": "2026-11-29 20:23:59",
+  "generated_at": "2026-11-29 20:38:59",
   "refresh_sec": 15,
-  "total_players": 9,
+  "total_players": 10,
   "top_score": 66.92,
   "rows": [
     {
@@ -17,6 +17,22 @@
     },
     {
       "rank": 2,
+      "nickname": "阿宇先生#5141",
+      "score": 12.93,
+      "presence_min": 22.5,
+      "speaking_min": 1,
+      "screen_min": 21
+    },
+    {
+      "rank": 3,
+      "nickname": "九道#5546",
+      "score": 9.94,
+      "presence_min": 26.5,
+      "speaking_min": 0,
+      "screen_min": 26
+    },
+    {
+      "rank": 4,
       "nickname": "鬼谷子#3341",
       "score": 9.61,
       "presence_min": 23.8,
@@ -24,34 +40,18 @@
       "screen_min": 23
     },
     {
-      "rank": 3,
-      "nickname": "九道#5546",
+      "rank": 5,
+      "nickname": "好运来#5373",
       "score": 7.69,
       "presence_min": 20.5,
       "speaking_min": 0,
       "screen_min": 20
     },
     {
-      "rank": 4,
-      "nickname": "阿宇先生#5141",
-      "score": 6.02,
-      "presence_min": 13.0,
-      "speaking_min": 0,
-      "screen_min": 12
-    },
-    {
-      "rank": 5,
-      "nickname": "好运来#5373",
-      "score": 4.31,
-      "presence_min": 11.5,
-      "speaking_min": 0,
-      "screen_min": 12
-    },
-    {
       "rank": 6,
       "nickname": "Jasper#0806",
-      "score": 2.88,
-      "presence_min": 11.5,
+      "score": 5.81,
+      "presence_min": 23.2,
       "speaking_min": 0,
       "screen_min": 0
     },
@@ -65,6 +65,14 @@
     },
     {
       "rank": 8,
+      "nickname": "wahaha#9470",
+      "score": 0.81,
+      "presence_min": 18.8,
+      "speaking_min": 0,
+      "screen_min": 18
+    },
+    {
+      "rank": 9,
       "nickname": "89757#7581",
       "score": 0.44,
       "presence_min": 1.2,
@@ -72,7 +80,7 @@
       "screen_min": 1
     },
     {
-      "rank": 9,
+      "rank": 10,
       "nickname": "迎祥又催财#6687",
       "score": 0.06,
       "presence_min": 0.2,
@@ -81,9 +89,9 @@
     }
   ],
   "source": {
-    "at": "2026-11-29 20:23:56",
-    "members": 9,
-    "watch_state": "ok"
+    "at": "2026-11-29 20:38:46",
+    "members": 3,
+    "watch_state": "suspect"
   },
   "newcomer": {
     "enabled": false,
@@ -91,6 +99,6 @@
     "qualified_count": 0
   },
   "status": "live",
-  "_published_at": "2026-11-29 20:24:01",
-  "_published_epoch": 1795955041
+  "_published_at": "2026-11-29 20:39:01",
+  "_published_epoch": 1795955941
 }

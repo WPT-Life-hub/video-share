@@ -2,9 +2,9 @@
   "ok": true,
   "season": "S4",
   "day": "2026-11-29",
-  "generated_at": "2026-11-29 19:49:00",
+  "generated_at": "2026-11-29 20:04:00",
   "refresh_sec": 15,
-  "total_players": 3,
+  "total_players": 4,
   "top_score": 66.92,
   "rows": [
     {
@@ -30,12 +30,20 @@
       "presence_min": 2.5,
       "speaking_min": 0,
       "screen_min": 2
+    },
+    {
+      "rank": 4,
+      "nickname": "九道#5546",
+      "score": 0.19,
+      "presence_min": 0.5,
+      "speaking_min": 0,
+      "screen_min": 0
     }
   ],
   "source": {
-    "at": "2026-11-29 19:48:40",
-    "members": 0,
-    "watch_state": "idle"
+    "at": "2026-11-29 20:03:51",
+    "members": 4,
+    "watch_state": "ok"
   },
   "newcomer": {
     "enabled": false,
@@ -43,6 +51,6 @@
     "qualified_count": 0
   },
   "status": "live",
-  "_published_at": "2026-11-29 19:49:01",
-  "_published_epoch": 1795952941
+  "_published_at": "2026-11-29 20:04:03",
+  "_published_epoch": 1795953843
 }

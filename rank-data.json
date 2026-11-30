@@ -2,47 +2,135 @@
   "ok": true,
   "season": "S4",
   "day": "2026-11-30",
-  "generated_at": "2026-11-30 18:03:59",
+  "generated_at": "2026-11-30 18:18:59",
   "refresh_sec": 15,
-  "total_players": 4,
-  "top_score": 7.19,
+  "total_players": 15,
+  "top_score": 33.64,
   "rows": [
     {
       "rank": 1,
       "nickname": "残月7777777#4986",
-      "score": 7.19,
-      "presence_min": 2.0,
-      "speaking_min": 2,
-      "screen_min": 1
+      "score": 33.64,
+      "presence_min": 17.0,
+      "speaking_min": 7,
+      "screen_min": 16
     },
     {
       "rank": 2,
+      "nickname": "伤心雨25#7748",
+      "score": 11.51,
+      "presence_min": 12.0,
+      "speaking_min": 2,
+      "screen_min": 12
+    },
+    {
+      "rank": 3,
+      "nickname": "阿宇先生#5141",
+      "score": 8.9,
+      "presence_min": 14.8,
+      "speaking_min": 1,
+      "screen_min": 15
+    },
+    {
+      "rank": 4,
+      "nickname": "重炮手雷龙#2247",
+      "score": 6.0,
+      "presence_min": 16.0,
+      "speaking_min": 0,
+      "screen_min": 16
+    },
+    {
+      "rank": 5,
+      "nickname": "tom#8927",
+      "score": 5.72,
+      "presence_min": 15.2,
+      "speaking_min": 0,
+      "screen_min": 15
+    },
+    {
+      "rank": 6,
+      "nickname": "you12#8681",
+      "score": 4.12,
+      "presence_min": 11.0,
+      "speaking_min": 0,
+      "screen_min": 11
+    },
+    {
+      "rank": 7,
+      "nickname": "wahaha#9470",
+      "score": 4.09,
+      "presence_min": 11.0,
+      "speaking_min": 0,
+      "screen_min": 11
+    },
+    {
+      "rank": 8,
+      "nickname": "余生请#4858",
+      "score": 3.84,
+      "presence_min": 10.2,
+      "speaking_min": 0,
+      "screen_min": 10
+    },
+    {
+      "rank": 9,
+      "nickname": "大大大佬#1143",
+      "score": 2.34,
+      "presence_min": 6.2,
+      "speaking_min": 0,
+      "screen_min": 6
+    },
+    {
+      "rank": 10,
+      "nickname": "雷猴啊#0422",
+      "score": 2.25,
+      "presence_min": 6.0,
+      "speaking_min": 0,
+      "screen_min": 6
+    },
+    {
+      "rank": 11,
+      "nickname": "许多#8306",
+      "score": 2.16,
+      "presence_min": 5.8,
+      "speaking_min": 0,
+      "screen_min": 6
+    },
+    {
+      "rank": 12,
+      "nickname": "小小#1385",
+      "score": 1.97,
+      "presence_min": 5.2,
+      "speaking_min": 0,
+      "screen_min": 5
+    },
+    {
+      "rank": 13,
+      "nickname": "yt#6219",
+      "score": 1.97,
+      "presence_min": 5.2,
+      "speaking_min": 0,
+      "screen_min": 5
+    },
+    {
+      "rank": 14,
+      "nickname": "一路狂飙#5776",
+      "score": 1.84,
+      "presence_min": 7.5,
+      "speaking_min": 0,
+      "screen_min": 1
+    },
+    {
+      "rank": 15,
       "nickname": "luojiya#5066",
       "score": 0.38,
       "presence_min": 1.0,
       "speaking_min": 0,
       "screen_min": 1
-    },
-    {
-      "rank": 3,
-      "nickname": "重炮手雷龙#2247",
-      "score": 0.38,
-      "presence_min": 1.0,
-      "speaking_min": 0,
-      "screen_min": 1
-    },
-    {
-      "rank": 4,
-      "nickname": "tom#8927",
-      "score": 0.09,
-      "presence_min": 0.2,
-      "speaking_min": 0,
-      "screen_min": 0
     }
   ],
   "source": {
-    "at": "2026-11-30 18:03:43",
-    "members": 5,
+    "at": "2026-11-30 18:18:40",
+    "members": 20,
     "watch_state": "ok"
   },
   "newcomer": {
@@ -51,6 +139,6 @@
     "qualified_count": 0
   },
   "status": "live",
-  "_published_at": "2026-11-30 18:04:01",
-  "_published_epoch": 1796033041
+  "_published_at": "2026-11-30 18:19:02",
+  "_published_epoch": 1796033942
 }

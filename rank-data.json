@@ -2,9 +2,9 @@
   "ok": true,
   "season": "S4",
   "day": "2026-11-30",
-  "generated_at": "2026-11-30 23:03:59",
+  "generated_at": "2026-11-30 23:18:59",
   "refresh_sec": 15,
-  "total_players": 40,
+  "total_players": 41,
   "top_score": 401.3,
   "rows": [
     {
@@ -273,6 +273,14 @@
     },
     {
       "rank": 34,
+      "nickname": "，，#3008",
+      "score": 0.31,
+      "presence_min": 1.2,
+      "speaking_min": 0,
+      "screen_min": 0
+    },
+    {
+      "rank": 35,
       "nickname": "89757#7581",
       "score": 0.28,
       "presence_min": 0.8,
@@ -280,7 +288,7 @@
       "screen_min": 1
     },
     {
-      "rank": 35,
+      "rank": 36,
       "nickname": "shy#7988",
       "score": 0.28,
       "presence_min": 1.0,
@@ -288,7 +296,7 @@
       "screen_min": 0
     },
     {
-      "rank": 36,
+      "rank": 37,
       "nickname": "我是大帅逼#1513",
       "score": 0.19,
       "presence_min": 0.5,
@@ -296,7 +304,7 @@
       "screen_min": 0
     },
     {
-      "rank": 37,
+      "rank": 38,
       "nickname": "Jasper#0806",
       "score": 0.19,
       "presence_min": 0.8,
@@ -304,7 +312,7 @@
       "screen_min": 0
     },
     {
-      "rank": 38,
+      "rank": 39,
       "nickname": "OUOU66",
       "score": 0.09,
       "presence_min": 0.2,
@@ -312,7 +320,7 @@
       "screen_min": 0
     },
     {
-      "rank": 39,
+      "rank": 40,
       "nickname": "鬼谷子#3341",
       "score": 0.09,
       "presence_min": 0.2,
@@ -320,7 +328,7 @@
       "screen_min": 0
     },
     {
-      "rank": 40,
+      "rank": 41,
       "nickname": "春天来了#9783",
       "score": 0.06,
       "presence_min": 0.2,
@@ -329,9 +337,9 @@
     }
   ],
   "source": {
-    "at": "2026-11-30 23:03:35",
-    "members": 0,
-    "watch_state": "idle"
+    "at": "2026-11-30 23:18:39",
+    "members": 3,
+    "watch_state": "init"
   },
   "newcomer": {
     "enabled": false,
@@ -339,6 +347,6 @@
     "qualified_count": 0
   },
   "status": "live",
-  "_published_at": "2026-11-30 23:04:01",
-  "_published_epoch": 1796051041
+  "_published_at": "2026-11-30 23:19:01",
+  "_published_epoch": 1796051941
 }

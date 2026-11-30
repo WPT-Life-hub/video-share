@@ -2,9 +2,9 @@
   "ok": true,
   "season": "S4",
   "day": "2026-11-30",
-  "generated_at": "2026-11-30 21:53:57",
+  "generated_at": "2026-11-30 22:13:59",
   "refresh_sec": 15,
-  "total_players": 35,
+  "total_players": 36,
   "top_score": 391.23,
   "rows": [
     {
@@ -105,17 +105,17 @@
     },
     {
       "rank": 13,
-      "nickname": "许多#8306",
-      "score": 64.16,
-      "presence_min": 174.5,
+      "nickname": "雷猴啊#0422",
+      "score": 66.16,
+      "presence_min": 182.8,
       "speaking_min": 0,
       "screen_min": 164
     },
     {
       "rank": 14,
-      "nickname": "雷猴啊#0422",
-      "score": 63.97,
-      "presence_min": 174.0,
+      "nickname": "许多#8306",
+      "score": 64.16,
+      "presence_min": 174.5,
       "speaking_min": 0,
       "screen_min": 164
     },
@@ -162,13 +162,21 @@
     {
       "rank": 20,
       "nickname": "wu2435#3814",
-      "score": 37.34,
-      "presence_min": 103.0,
+      "score": 37.44,
+      "presence_min": 103.2,
       "speaking_min": 0,
       "screen_min": 93
     },
     {
       "rank": 21,
+      "nickname": "小甩#9507",
+      "score": 28.21,
+      "presence_min": 13.8,
+      "speaking_min": 6,
+      "screen_min": 7
+    },
+    {
+      "rank": 22,
       "nickname": "紫梦幻夜#9909",
       "score": 24.5,
       "presence_min": 98.0,
@@ -176,7 +184,7 @@
       "screen_min": 0
     },
     {
-      "rank": 22,
+      "rank": 23,
       "nickname": "jinchannacai#7634",
       "score": 22.19,
       "presence_min": 88.8,
@@ -184,7 +192,7 @@
       "screen_min": 0
     },
     {
-      "rank": 23,
+      "rank": 24,
       "nickname": "Li-Will#1663",
       "score": 6.47,
       "presence_min": 17.2,
@@ -192,7 +200,7 @@
       "screen_min": 17
     },
     {
-      "rank": 24,
+      "rank": 25,
       "nickname": "luojiya#5066",
       "score": 5.69,
       "presence_min": 15.5,
@@ -200,7 +208,7 @@
       "screen_min": 14
     },
     {
-      "rank": 25,
+      "rank": 26,
       "nickname": "九道#5546",
       "score": 4.28,
       "presence_min": 12.2,
@@ -208,7 +216,7 @@
       "screen_min": 10
     },
     {
-      "rank": 26,
+      "rank": 27,
       "nickname": "半梦半醒#0330",
       "score": 3.38,
       "presence_min": 9.0,
@@ -216,7 +224,7 @@
       "screen_min": 9
     },
     {
-      "rank": 27,
+      "rank": 28,
       "nickname": "嘿嘿(*＾ー＾)#7047",
       "score": 3.25,
       "presence_min": 48.8,
@@ -224,20 +232,12 @@
       "screen_min": 48
     },
     {
-      "rank": 28,
+      "rank": 29,
       "nickname": "谈宣不偷鸡#9324",
       "score": 3.25,
       "presence_min": 8.8,
       "speaking_min": 0,
       "screen_min": 8
-    },
-    {
-      "rank": 29,
-      "nickname": "小甩#9507",
-      "score": 1.53,
-      "presence_min": 5.0,
-      "speaking_min": 0,
-      "screen_min": 2
     },
     {
       "rank": 30,
@@ -257,6 +257,14 @@
     },
     {
       "rank": 32,
+      "nickname": "今晚打老虎#3591",
+      "score": 0.38,
+      "presence_min": 1.0,
+      "speaking_min": 0,
+      "screen_min": 1
+    },
+    {
+      "rank": 33,
       "nickname": "89757#7581",
       "score": 0.28,
       "presence_min": 0.8,
@@ -264,7 +272,7 @@
       "screen_min": 1
     },
     {
-      "rank": 33,
+      "rank": 34,
       "nickname": "OUOU66",
       "score": 0.09,
       "presence_min": 0.2,
@@ -272,7 +280,7 @@
       "screen_min": 0
     },
     {
-      "rank": 34,
+      "rank": 35,
       "nickname": "鬼谷子#3341",
       "score": 0.09,
       "presence_min": 0.2,
@@ -280,7 +288,7 @@
       "screen_min": 0
     },
     {
-      "rank": 35,
+      "rank": 36,
       "nickname": "春天来了#9783",
       "score": 0.06,
       "presence_min": 0.2,
@@ -289,9 +297,9 @@
     }
   ],
   "source": {
-    "at": "2026-11-30 21:52:53",
-    "members": 0,
-    "watch_state": "idle"
+    "at": "2026-11-30 22:13:55",
+    "members": 7,
+    "watch_state": "ok"
   },
   "newcomer": {
     "enabled": false,
@@ -299,6 +307,6 @@
     "qualified_count": 0
   },
   "status": "live",
-  "_published_at": "2026-11-30 21:54:06",
-  "_published_epoch": 1796046846
+  "_published_at": "2026-11-30 22:14:01",
+  "_published_epoch": 1796048041
 }
